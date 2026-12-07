@@ -46,6 +46,9 @@
             "class": "Capell\\WidgetHotspots\\WidgetHotspotsContribution"
         }
     ],
+    "uninstall": {
+        "dataBehaviour": "keeps"
+    },
     "database": {
         "migrations": false,
         "settings": false,
