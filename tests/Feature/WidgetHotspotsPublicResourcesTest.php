@@ -95,7 +95,7 @@ it('loads resources for every public showcase member and preserves standalone la
             ]);
     }
 
-    expect($document->saveHtml($runtime))->not->toContain('__capell', 'capell-app.hotspots', 'instance_id', 'state_version', 'permissions', 'selector', 'field_path');
+    expect($document->saveHtml($runtime))->not->toContain('__capell')->not->toContain('capell-app.hotspots')->not->toContain('instance_id')->not->toContain('state_version')->not->toContain('permissions')->not->toContain('selector')->not->toContain('field_path');
     assertCapellPublicOutputIsSafe($document->saveHtml(), 'Public widget fixture');
 })->with([
     'showcase anonymous' => ['showcase', false],

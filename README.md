@@ -11,7 +11,7 @@ A dot's note can also carry an "Open details" link to something else you've put 
 Visitors using a keyboard move from dot to dot with the arrow keys. On a phone the dots are big enough to hit with a thumb, and they take your theme's main colour.
 
 - **Price and availability:** Check current availability and price on the [Capell Marketplace listing](https://capell.app/marketplace/extensions/widget-hotspots).
-- **Licence:** Check the licence terms on the [Capell Marketplace listing](https://capell.app/marketplace/extensions/widget-hotspots).
+- **Licence:** Published under MIT in `composer.json`.
 - **Requires:** `PHP ^8.4`, `capell-app/admin ^1.0`, `capell-app/core ^1.0.87`, `capell-app/frontend ^1.0.79`, `capell-app/layout-builder ^1.0.44`, `spatie/laravel-package-tools ^1.0`.
 - **Install:** `composer require capell-app/widget-hotspots:@beta`.
 

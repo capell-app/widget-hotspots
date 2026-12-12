@@ -2,7 +2,7 @@
     "name": "capell-app/widget-hotspots",
     "description": "Image hotspot widget for Capell pages with up to thirty numbered dots visitors tap to read about each part of a picture. Needs Layout Builder.",
     "type": "library",
-    "license": "proprietary",
+    "license": "MIT",
     "require": {
         "php": "^8.4",
         "capell-app/admin": "^1.0",

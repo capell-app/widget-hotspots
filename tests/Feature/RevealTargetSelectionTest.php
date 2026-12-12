@@ -93,13 +93,13 @@ it('renders only prepared public target links and safely omits missing target id
     $html = view('capell-widget-hotspots::widget', ['renderData' => $renderData, 'publicPageRenderData' => $pageData])->render();
     $document = HTMLDocument::createFromString($html, LIBXML_NOERROR);
     expect($document->querySelector('a[data-capell-interaction]')?->getAttribute('href'))->toBe('/widgets/signed-locator')
-        ->and($html)->not->toContain($targetId, '__capell', 'targetInstanceId');
+        ->and($html)->not->toContain($targetId)->not->toContain('__capell')->not->toContain('targetInstanceId');
     $pageData->widgetInteractionLocators = [];
     $html = view('capell-widget-hotspots::widget', ['renderData' => $renderData, 'publicPageRenderData' => $pageData])->render();
     $document = HTMLDocument::createFromString($html, LIBXML_NOERROR);
     expect($document->querySelector('a[data-capell-interaction]'))->toBeNull()
         ->and($document->body?->textContent)->toContain('Studio', 'Visit')
-        ->and($html)->not->toContain($targetId, '__capell', 'targetInstanceId');
+        ->and($html)->not->toContain($targetId)->not->toContain('__capell')->not->toContain('targetInstanceId');
 });
 
 it('selects newly added targets before the first save and persists their live identities', function (): void {
